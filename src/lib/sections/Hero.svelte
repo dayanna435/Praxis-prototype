@@ -8,7 +8,7 @@
             <h3>Your Way</h3>
             <p>A phase-based learning platform that adapts to your experience. Learn by doing with real projects, live coding environments, and a skill tree that grows with you.</p>
             <div class="hero-cta">
-                <a class="cta-button" href="">GET_STARTED/</a>
+                <a class="cta-button" href="https://github.com/dnbsammie/praxis">GET_STARTED/</a>
                 <a class="cta-button" href="https://github.com/dnbsammie/praxis" target="_blank">READ_DOCS/</a>
             </div>
         </div>

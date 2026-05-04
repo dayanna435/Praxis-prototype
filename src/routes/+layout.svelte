@@ -1,6 +1,12 @@
 <script lang="ts">
-	import { favicon } from '$lib';
+	import { onMount } from 'svelte';
+	import { favicon, scrollSystem } from '$lib';
 	import "../styles/index.css";
+
+	onMount(()=>{
+		scrollSystem.init();
+	})
+
 	let { children } = $props();
 </script>
 
