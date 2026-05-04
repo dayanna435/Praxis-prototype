@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Headline:wght@200..700&family=Stack+Sans+Notch:wght@200..700&family=Stack+Sans+Text:wght@200..700&display=swap');
+:root {
+    /* === Typography === */
+    /* Font Family */
+    --font-notch:"Stack Sans Notch", sans-serif;
+    --font-head:"Stack Sans Headline", sans-serif;
+    --font-text:"Stack Sans Text", sans-serif;
+    /* Font Size */
+    --font-h1: 4.210rem;
+    --font-h2: 3.158rem;
+    --font-h3: 2.369rem;
+    --font-h4: 1.777rem;
+    --font-h5: 1.333rem;
+    --font-h6: 1.214rem;
+    --font-body: 1.067rem;
+    --font-small: 0.833rem;
+    /* ==== Spacing ==== */
+    /* Space Gaps */
+    --space-xxs: clamp(0.25rem, 0.25rem + 0.2vw, 0.5rem);
+    --space-xs: clamp(0.5rem, 0.5rem + 0.5vw, 1rem);
+    --space-sm: clamp(0.75rem, 0.75rem + 0.8vw, 1.25rem);
+    --space-md: clamp(1rem, 1rem + 1vw, 2rem);
+    --space-lg: clamp(1.5rem, 1.5rem + 1.5vw, 3rem);
+    --space-xl: clamp(2rem, 2rem + 2vw, 4rem);
+    --space-xxl: clamp(3rem, 3rem + 3vw, 6rem);
+    /* Max Width */
+    --max-width-xxs: 360px;
+    --max-width-xs: 576px;
+    --max-width-sm: 768px;
+    --max-width-md: 960px;
+    --max-width-lg: 1200px;
+    --max-width-xl: 1440px;
+    --max-width-xxl: 1920px;
+    /* ==== Colors ==== */
+    --tone-t10: hsl(193, 100%, 95%);
+    --tone-t09: hsl(193, 100%, 90%);
+    --tone-t08: hsl(193, 100%, 80%);
+    --tone-t07: hsl(193, 100%, 70%);
+    --tone-t06: hsl(193, 100%, 60%);
+    --tone-t05: hsl(193, 100%, 50%);
+    --tone-t04: hsl(193, 100%, 40%);
+    --tone-t03: hsl(193, 100%, 30%);
+    --tone-t02: hsl(193, 100%, 20%);
+    --tone-t01: hsl(193, 100%, 10%);
+    --tone-t00: hsl(193, 10%, 05%);
+}

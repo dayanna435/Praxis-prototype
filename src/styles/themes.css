@@ -1,0 +1,256 @@
+/* DEFAULT */
+[data-theme="default"][data-mode="dark"] {
+    --background: hsl(180, 38%, 3%);
+    --foreground: hsl(180, 38%, 6%);
+    --text-primary: hsl(180, 32%, 93%);
+    --text-secondary: hsl(180, 32%, 81%);
+    --text-muted: hsl(180, 20%, 60%);
+    --symbols: hsl(182, 30%, 65%);
+    --border: hsl(180, 20%, 12%);
+    --surface: hsl(180, 30%, 8%);
+    --surface-2: hsl(180, 30%, 12%);
+    --primary: hsl(182, 48%, 70%);
+    --primary-foreground: hsl(180, 38%, 6%);
+    --secondary: hsl(182, 54%, 33%);
+    --secondary-foreground: hsl(180, 32%, 93%);
+    --accent: hsl(182, 62%, 53%);
+    --accent-foreground: hsl(180, 38%, 6%);
+    --destructive: hsl(0, 62%, 55%);
+    --warning: hsl(38, 92%, 58%);
+    --success: hsl(142, 60%, 45%);
+}
+
+[data-theme="default"][data-mode="light"] {
+    --background: hsl(180, 30%, 98%);
+    --foreground: hsl(180, 25%, 94%);
+    --text-primary: hsl(180, 30%, 10%);
+    --text-secondary: hsl(180, 20%, 28%);
+    --text-muted: hsl(180, 15%, 45%);
+    --symbols: hsl(182, 25%, 40%);
+    --border: hsl(180, 20%, 85%);
+    --surface: hsl(180, 25%, 96%);
+    --surface-2: hsl(180, 25%, 92%);
+    --primary: hsl(182, 60%, 40%);
+    --primary-foreground: hsl(0, 0%, 100%);
+    --secondary: hsl(182, 40%, 75%);
+    --secondary-foreground: hsl(180, 30%, 10%);
+    --accent: hsl(182, 70%, 45%);
+    --accent-foreground: hsl(0, 0%, 100%);
+    --destructive: hsl(0, 65%, 50%);
+    --warning: hsl(38, 95%, 50%);
+    --success: hsl(142, 55%, 40%);
+}
+/* Gruvbox */
+/* [data-theme="gruvbox"][data-mode="dark"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+}
+
+[data-theme="gruvbox"][data-mode="light"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+} */
+
+/* Greek Noir */
+/* [data-theme="greeknoir"][data-mode="dark"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+}
+
+[data-theme="greeknoir"][data-mode="light"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+} */
+
+/* Kimbie */
+/* [data-theme="kimbie"][data-mode="dark"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+}
+
+[data-theme="kimbie"][data-mode="light"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+} */
+
+/* Monokai */
+/* [data-theme="monokai"][data-mode="dark"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+}
+
+[data-theme="monokai"][data-mode="light"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+} */
+
+/* Nord */
+/* [data-theme="nord"][data-mode="dark"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+}
+
+[data-theme="nord"][data-mode="light"] {
+    --background: hsl();
+    --foreground: hsl();
+    --text-primary: hsl();
+    --text-secondary: hsl();
+    --text-muted: hsl();
+    --symbols: hsl();
+    --border: hsl();
+    --surface: hsl();
+    --surface-2: hsl();
+    --primary: hsl();
+    --primary-foreground: hsl();
+    --secondary: hsl();
+    --secondary-foreground: hsl();
+    --accent: hsl();
+    --accent-foreground: hsl();
+    --destructive: hsl();
+    --warning: hsl();
+    --success: hsl();
+} */
