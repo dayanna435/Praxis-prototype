@@ -56,6 +56,14 @@ p, li { font-size: var(--font-h6); }
 label, figcaption, small { font-size: var(--font-small);}
 
 /* === Elements === */
+a{
+    text-decoration: none;
+    font-family: var(--font-text);
+    font-size: var(--font-h6);
+    color: inherit;
+    transition: all 0.3s ease-in-out;
+}
+
 img { 
     width: 100%; 
     height: 100%; 
@@ -76,7 +84,28 @@ img {
 
 }
 
+ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+li {
+    list-style-type: none;
+    list-style-position: inside;
+}
+
 /* === Content Row === */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    width: 100%;
+}
+
 main {
     position: relative;
     z-index: 0;

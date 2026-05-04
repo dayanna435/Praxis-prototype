@@ -4,8 +4,8 @@
     import Hero from "$lib/sections/Hero.svelte";
 </script>
 
-<Header/>
 <Background/>
 <main>
+    <Header/>
     <Hero/>
 </main>
